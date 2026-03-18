@@ -1,0 +1,21 @@
+{
+  "generated": {
+    "drones": 10,
+    "steps": 40,
+    "dt": 1.0,
+    "advance_per_step": 5.0,
+    "seed": 2026,
+    "defenders": [0, 1],
+    "formations": [
+      { "start_id": 1, "origin": [0.0, 0.0], "rows": 4, "x_step": 2.0, "y_step": 2.0, "z": 2.0 }
+    ],
+    "engagements": {
+      "laser_damage": 15.0,
+      "missile_damage": 100.0,
+      "laser_duration": [0.8, 1.5],
+      "force_every_n_steps": 10,
+      "force_count": 1,
+      "count_weights": [0.8, 0.58, 0.2]
+    }
+  }
+}

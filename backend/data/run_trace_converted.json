@@ -1,0 +1,26 @@
+{
+  "generated": {
+    "drones": 10,
+    "steps": 40,
+    "dt": 1.0,
+    "advance_per_step": 6.5,
+    "seed": 3033,
+    "defenders": [0, 1],
+    "formations": [
+      { "start_id": 1, "origin": [0.0, 0.0], "rows": 4, "x_step": 2.0, "y_step": 2.0, "z": 5.0 }
+    ],
+    "trajectory": {
+      "source": "run_trace.json",
+      "drone_ids": [270, 271, 272, 273, 274, 275, 276, 277, 278, 279],
+      "scale": 0.02
+    },
+    "engagements": {
+      "laser_damage": 15.0,
+      "missile_damage": 100.0,
+      "laser_duration": [0.8, 1.5],
+      "force_every_n_steps": 10,
+      "force_count": 1,
+      "count_weights": [0.8, 0.18, 0.02]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+numpy==1.26.4
+msgpack==0.6.2
+msgpack-rpc-python==0.4.1
+opencv-python-headless==4.8.0.76
+pytest==8.3.4
